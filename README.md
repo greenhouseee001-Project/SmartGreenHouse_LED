@@ -13,8 +13,7 @@ Sistem pencahayaan otomatis untuk Greenhouse menggunakan Lampu **HPL Full Spectr
 2. Edit `src/main.cpp` & `src/main_sim.cpp` untuk memasukkan Blynk Auth Token Anda.
 
 ## 📤 Upload & Simulasi
-- **Hardware**: `pio run -e hardware -t upload`
-- **Simulasi**: Jalankan perintah `Wokwi: Start Simulator` (Pastikan sudah build `pio run -e simulation`).
+Panduan konfigurasi lingkungan (Environment) dapat dilihat pada file `platformio.ini`. Gunakan environment `hardware` untuk perangkat fisik atau `simulation` untuk pengujian via Wokwi.
 
 ## 🗺️ Pin Mapping
 - DHT22: `GPIO 4`
